@@ -458,7 +458,7 @@ let
           }
           {
             _args =[
-              "ALT + F1"
+              "ALT + F2"
               (lib.generators.mkLuaInline ''hl.dsp.exec_cmd("firefox-devedition")'')
             ];
           }
