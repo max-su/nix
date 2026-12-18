@@ -51,12 +51,12 @@
           useGlobalPkgs = true;
           useUserPackages = true;
           extraSpecialArgs = { inherit inputs; };
-          users.frieren = {
+          users.fern = {
             imports = [
               config.flake.modules.homeManager.fern
               # No external monitor
               # config.flake.modules.homeManager.henesys-monitors
-              # Noctalia wallpaper
+              # Noctalia wallpapert
               config.flake.modules.homeManager.henesys-wallpaper
             ];
           };
