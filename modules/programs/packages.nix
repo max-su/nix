@@ -68,4 +68,5 @@ in
 {
   flake.modules.nixos.base.imports = [ system ];
   flake.modules.homeManager.frieren.imports = [ home ];
+  flake.modules.homeManager.fern.imports = [ home ];
 }

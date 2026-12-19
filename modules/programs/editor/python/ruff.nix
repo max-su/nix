@@ -11,4 +11,5 @@ let
 in
 {
   flake.modules.homeManager.frieren.imports = [ homeManager ];
+  flake.modules.homeManager.fern.imports = [ homeManager ];
 }
