@@ -29,6 +29,7 @@
       # This records the on-disk schema from the original installation. Do not
       # bump it when updating nixpkgs; only change it for a deliberate reinstall.
       system.stateVersion = "26.11";
+      custom.autologinUser = "frieren";
 
       # Bootloader + Kernel
       boot = {
