@@ -23,6 +23,7 @@ let
       ffmpegthumbnailer
       statix
       inputs.hyprland-preview-share-picker.packages.${pkgs.stdenv.hostPlatform.system}.default
+      inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
       ffmpeg
       mpv
       rose-pine-cursor
