@@ -458,12 +458,6 @@ let
           }
           {
             _args =[
-              "ALT + F2"
-              (lib.generators.mkLuaInline ''hl.dsp.exec_cmd("firefox-devedition")'')
-            ];
-          }
-          {
-            _args =[
               "ALT + D"
               (lib.generators.mkLuaInline ''hl.dsp.exec_cmd("noctalia msg media next")'')
             ];
@@ -526,4 +520,5 @@ in
 {
   flake.modules.nixos.base.imports = [ nixos ];
   flake.modules.homeManager.frieren.imports = [ homeManager ];
+  flake.modules.homeManager.fern.imports = [ homeManager ];
 }
