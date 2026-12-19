@@ -34,6 +34,23 @@ let
           }
         })
 
+        -- Touchpad: 3-finger horizontal swipe switches workspaces
+        hl.gesture({
+          fingers = 3,
+          direction = "horizontal",
+          action = "workspace",
+        })
+
+        hl.config({
+          gestures = {
+            workspace_swipe_distance = 300,
+            workspace_swipe_cancel_ratio = 0.2,
+            workspace_swipe_min_speed_to_force = 5,
+            workspace_swipe_create_new = false,
+            -- workspace_swipe_invert = false, -- flip if the direction feels backwards
+          }
+        })
+
         -- Animation speed multiplier
         -- 1.0 = default
         -- 2.0 = twice as fast
