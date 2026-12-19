@@ -40,6 +40,20 @@
         };
         kernelPackages = pkgs.linuxPackages_latest;
       };
+
+      # s2idle + lid suspend
+      boot.kernelParams = [ "mem_sleep_default=s2idle" ];
+
+      services.logind.settings.Login = {
+        HandleLidSwitch = "suspend";
+        HandleLidSwitchExternalPower = "suspend";
+        HandleLidSwitchDocked = "ignore";
+      };
+
+      powerManagement.enable = true;
+      services.power-profiles-daemon.enable = true;
+      services.fwupd.enable = true;
+      services.upower.enable = true;
     };
 
   flake.nixosConfigurations.henesys = inputs.nixpkgs.lib.nixosSystem {
